@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BetterTogether 💙</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/2099/2099199.png">
+</head>
+<body>
+
+  <!-- Intro -->
+  <div id="intro" class="fade">
+    <h1>Harshita 💙 Prateek</h1>
+  </div>
+
+  <!-- Loading Screen -->
+  <div id="loading" class="fade hidden">
+    <p>Loading our memories... 💙</p>
+  </div>
+
+  <!-- Password Screen -->
+  <div id="passwordScreen" class="hidden fade">
+    <h2>password likh hizre 😘</h2>
+    <input type="password" id="passwordInput" placeholder="Enter password">
+    <button id="checkPassword">💌</button>
+    <p id="wrongPass" class="hidden">Nahi yeh nahi tha 😜</p>
+  </div>
+
+  <!-- Main Content -->
+  <div id="main" class="hidden">
+
+    <!-- Envelope -->
+    <div id="envelope">
+      <div id="message">Happy 20th Birthday, my love 💙</div>
+      <button id="openEnvelope">💌 Open</button>
+    </div>
+
+    <!-- Music Player -->
+    <div id="musicPlayer">
+      <div id="vinyl"></div>
+      <audio id="song" src="Our Song ❤.mp3" preload="auto"></audio>
+    </div>
+
+    <!-- Book -->
+    <div id="book" class="hidden">
+      <div id="pageContainer"></div>
+      <button id="addLetter">Write another letter 💌</button>
+    </div>
+
+    <!-- Ending -->
+    <div id="endMessage" class="hidden">
+      <p>With love, forever and always — <b>Harshita 💙</b></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
